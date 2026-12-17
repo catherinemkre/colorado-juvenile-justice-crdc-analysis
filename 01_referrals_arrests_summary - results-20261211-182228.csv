@@ -1,0 +1,5 @@
+region,school_type,school_count,total_enrollment,total_students_referred,total_referral_instances,total_students_arrested,total_arrest_instances,referred_students_per_1k,referral_instances_per_1k,arrested_students_per_1k,arrest_instances_per_1k
+Colorado,Juvenile Justice Facility,13,338,0,0,0,0,0,0,0,0
+National (Other States),Juvenile Justice Facility,806,51330,0,0,0,0,0,0,0,0
+Colorado,Traditional School,1891,835533,3301,3576,138,156,3.95,4.28,0.17,0.19
+National (Other States),Traditional School,94361,47265645,192631,250680,33772,46639,4.08,5.3,0.71,0.99

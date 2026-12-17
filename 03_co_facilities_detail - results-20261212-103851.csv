@@ -1,0 +1,14 @@
+combokey_str,district_or_agency,facility_name,total_enrollment,facility_type_code,school_year_days,instructional_hours_per_week,total_youth_served_yr,youth_stay_over_180_days,students_oos,total_oos_instances,total_days_missed,fte_teachers_tot,fte_teachers_cert,fte_teachers_spedcert,fte_counselors,fte_psychologists,fte_social_workers,fte_nurses
+80028606702,Division of Youth Services,GRAND MESA YOUTH SERVICES CENTER,50,BOTH,197,27,34,20,0,0,0,9,9,1,0,0,1,0
+80028606703,Division of Youth Services,MOUNT VIEW YOUTH SERVICES CENTER,42,BOTH,197,27,82,47,6,6,0,7,7,3,0,0,1,0
+80028606668,Division of Youth Services,LOOKOUT MOUNTAIN,36,BOTH,207,30,104,50,16,56,0,15,14,2,0,0,1,0
+80291006344,Cherry Creek School District No. 5 in the county of Arapah,MARVIN W FOOTE YOUTH SERVICES,36,PRE,220,30,31,0,0,0,0,7.5,7.5,0.5,0,0,0,0
+80028606704,Division of Youth Services,PLATTE VALLEY YOUTH SERVICES CENTER,28,BOTH,197,27,87,39,0,0,0,8,8,3,0,0,0,0
+80294006342,Cheyenne Mountain School District No. 12 in the county of E,ZEBULON PIKE,25,PRE,173,30,25,0,0,0,0,6.1,5.1,1,0,0.5,0,0
+80336006345,School District No. 1 in the county of Denver and State of C,GILLIAM SCHOOL,23,PRE,365,30,70,0,0,0,0,9.6,9.6,1.6,1,0.6,0.6,0
+80258006343,School District 27J,PRAIRIE VISTA YOUTH SERVICES CENTER,20,POST,166,76,222,0,0,0,0,5,5,0,1,0,0,0
+80028606659,Division of Youth Services,Spring Creek Youth Services Center,20,BOTH,197,27,65,39,0,0,0,11,7,3,0,0,1,0
+80612006350,Pueblo School District No. 60 in the county of Pueblo and,PUEBLO YOUTH SERVICE CENTER,18,POST,150,38,162,0,0,0,0,4,4,1,0,0,0,0
+80480006347,Jefferson County School District No. R-1,MOUNTVIEW YOUTH SERVICE CENTER,16,POST,175,30,182,0,0,0,0,3.5,2,0.5,0,0,0,0
+80441006355,GreeleySchool District No. 6 in the county of Weld and Sta,PLATTE VALLEY YOUTH SERVICES CENTER,16,PRE,167,35,99,3,0,0,0,5.1,5.1,1.1,0,0,0,0
+80435006346,Mesa County Valley School District No. 51,GRAND MESA YOUTH SERVICES CENTER,8,PRE,177,25,218,0,0,0,0,3,3,1,0,1,0,0

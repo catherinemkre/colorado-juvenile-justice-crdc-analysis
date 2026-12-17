@@ -1,0 +1,5 @@
+region,school_type,school_count,total_enrollment,total_teacher_fte,pct_teachers_certified,pct_teachers_not_cert,pct_teachers_sped_cert,fte_teachers_absent_gt10d,pct_teachers_absent_gt10d,students_per_teacher,students_per_counselor,students_per_mental_health_fte,students_per_nurse,total_leo_fte,total_guard_fte,avg_jj_school_days,avg_jj_weekly_hours
+Colorado,Juvenile Justice Facility,13,338,93.8,92,8,20,5.5,5.9,3.6,169,38.9,,0,0,199.1,33.2
+National (Other States),Juvenile Justice Facility,806,51330,"5,361.10",94.7,5.3,19.8,"1,583.90",29.5,9.6,124.2,57.8,165,0,0,202.1,29.8
+Colorado,Traditional School,1891,835533,"53,339",94.6,5.4,11.1,"17,455.80",32.7,15.7,324.5,203.1,"1,558",470.7,940.5,,
+National (Other States),Traditional School,94361,47265645,"3,389,361.70",94.1,5.9,14.8,"1,223,884.60",36.1,13.9,340.7,210.5,713,"33,688.20","42,537.20",,

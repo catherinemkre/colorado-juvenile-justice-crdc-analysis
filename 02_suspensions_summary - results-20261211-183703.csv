@@ -1,0 +1,5 @@
+region,school_type,school_count,total_enrollment,total_students_iss,total_students_oos,total_oos_instances,total_days_missed,iss_students_per_1k,oos_students_per_1k,oos_instances_per_1k,days_missed_per_1k
+Colorado,Juvenile Justice Facility,13,338,0,22,62,0,0,65.09,183.43,0
+National (Other States),Juvenile Justice Facility,806,51330,0,4362,8684,42313,0,84.98,169.18,824.33
+Colorado,Traditional School,1891,835533,32561,43054,73174,151200,38.97,51.53,87.58,180.96
+National (Other States),Traditional School,94361,47265645,2293026,2487168,4394115,14139223,48.51,52.62,92.97,299.14

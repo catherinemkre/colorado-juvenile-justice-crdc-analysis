@@ -1,0 +1,8 @@
+region,facility_type,facility_count,prev_yr_teachers,curr_yr_teachers,pct_not_certified,pct_absent_gt10d
+Colorado,BOTH,5,31,50,10,0
+Colorado,POST,3,10,15,12,0
+Colorado,PRE,5,18,32,3.2,17.6
+National (Other States),-6,8,7,13,0,50
+National (Other States),BOTH,296,1406,1631,5.8,37.2
+National (Other States),POST,376,2107,2425,6.1,35.6
+National (Other States),PRE,126,1504,1944,4.1,16.8

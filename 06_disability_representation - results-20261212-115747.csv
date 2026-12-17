@@ -1,0 +1,5 @@
+region,school_type,school_count,total_enrollment,total_idea_enrollment,total_504_enrollment,pct_idea,pct_504,pct_any_disability
+Colorado,Juvenile Justice Facility,13,338,139,19,41.1,5.6,46.7
+National (Other States),Juvenile Justice Facility,806,51330,10894,2136,21.2,4.2,25.4
+Colorado,Traditional School,1891,835533,105921,35230,12.7,4.2,16.9
+National (Other States),Traditional School,94361,47265645,7069354,1874449,15,4,18.9
